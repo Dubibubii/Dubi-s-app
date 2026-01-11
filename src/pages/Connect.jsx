@@ -7,23 +7,23 @@ function Connect() {
   const socials = [
     {
       name: 'YouTube',
-      handle: '@Dubibubii',
-      url: 'https://www.youtube.com/@Dubibubii',
+      handle: '@dubibubii',
+      url: 'https://www.youtube.com/@dubibubii',
     },
     {
       name: 'Twitter / X',
-      handle: '@DubiBuubii',
-      url: 'https://twitter.com/DubiBuubii',
+      handle: '@dubibubii',
+      url: 'https://twitter.com/dubibubii',
     },
     {
       name: 'Instagram',
-      handle: '@DubiBuubii',
-      url: 'https://instagram.com/DubiBuubii',
+      handle: '@dubibubii',
+      url: 'https://instagram.com/dubibubii',
     },
     {
       name: 'TikTok',
-      handle: '@DubiBuubii',
-      url: 'https://tiktok.com/@DubiBuubii',
+      handle: '@dubibubii',
+      url: 'https://tiktok.com/@dubibubii',
     },
   ]
 
